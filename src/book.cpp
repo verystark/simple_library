@@ -1,11 +1,11 @@
 #include "book.hh"
-#include <iostream>
 #include "date.hh"
+#include <iostream>
 
 using namespace std;
 
 Book::Book(string author, string title, bool available):
-    author_(author), title_(title), available_(AVAILABLE), date_loaned_(Date()), due_date_(date_loaned_.advance(28))
+    author_(author), title_(title), available_(AVAILABLE), date_loaned_(Date())
 {
 }
 
@@ -22,7 +22,6 @@ void Book::print() const
         cout << "- loaned: ";
         date_loaned_.print();
         cout << "- to be returned: ";
-        due_date_.print();
     }
 }
 

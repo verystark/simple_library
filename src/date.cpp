@@ -16,13 +16,11 @@ Date::Date():
 Date::Date(unsigned int day, unsigned int month, unsigned int year):
     day_(day), month_(month), year_(year)
 {
-    if( month_ > 12 or month_ < 1 )
+    if( month_ > 12 || month_ < 1 )
     {
         month_ = 1;
     }
-    if ( day_ > MONTH_SIZES[month_ - 1]
-         or ( month_ == 2 and is_leap_year()
-             and day > MONTH_SIZES[month - 1] + 1 ) )
+    if ( day_ > MONTH_SIZES[month_ - 1] || ( month_ == 2 && is_leap_year() && day > MONTH_SIZES[month - 1] + 1 ) )
     {
         day_ = 1;
     }
@@ -37,12 +35,12 @@ void Date::advance(unsigned int days)
     day_ += days;
     while ( day_ > MONTH_SIZES[month_ - 1] )
     {
-        if ( month_ == 2 and day_ == 29 )
+        if ( month_ == 2 && day_ == 29 )
         {
             return;
         }
         day_ -= MONTH_SIZES[month_ - 1];
-        if ( month_ == 2 and is_leap_year() )
+        if ( month_ == 2 && is_leap_year() )
         {
             --day_;
         }
@@ -79,5 +77,5 @@ bool Date::is_leap_year() const
 {
     // A year is a leap year, if it is divisible by 4,
     // but not divisible by 100, unless it is divisible by 400
-    return (year_ % 4 == 0) and ((year_ % 100 != 0) or (year_ % 400 == 0));
+    return (year_ % 4 == 0) && ((year_ % 100 != 0) || (year_ % 400 == 0));
 }
