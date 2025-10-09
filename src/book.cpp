@@ -4,7 +4,7 @@
 
 using namespace std;
 
-Book::Book(string author, string title):
+Book::Book(string author, string title, bool available):
     author_(author), title_(title), available_(AVAILABLE), date_loaned_(Date()), due_date_(date_loaned_.advance(28))
 {
 }

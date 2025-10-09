@@ -13,8 +13,6 @@ public:
     // Default constructor if not yet borrowed
     Book(string author, string title, bool available = AVAILABLE);
 
-    // Constructor
-    Book(string author, string title);
     
     // Destructor
     ~Book();
@@ -25,13 +23,17 @@ public:
     // Loan book
     void loan(Date& today);
 
+    void give_back();
+
+    void renew();
+
 private:
     string author_;
     string title_;
     bool available_;
     Date date_loaned_;
     Date due_date_;
-}
+};
 
 
 #endif // BOOK_HH
