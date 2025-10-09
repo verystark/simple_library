@@ -22,10 +22,14 @@ public:
     // Prints the author and title of the book
     void print() const;
 
+    // Loan book
+    void loan(Date& today);
+
 private:
     string author_;
     string title_;
     bool available_;
+    Date date_loaned_;
     Date due_date_;
 }
 
