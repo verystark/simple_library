@@ -23,6 +23,7 @@ public:
     // Loan book
     void loan(Date& today);
 
+    // Return book
     void give_back();
 
     // Renew book

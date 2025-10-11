@@ -5,7 +5,7 @@
 int main()
 {
     // Creating a date
-    Date today(5, 5, 2020);
+    Date today(3, 10, 2025);
 
     // Creating a book
     Book book1("Phil Knight", "Shoe Dog");

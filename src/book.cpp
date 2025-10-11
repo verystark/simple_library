@@ -41,7 +41,11 @@ void Book::loan(Date& today)
 
 void Book::give_back()
 {
-    return;
+    if (!available_) {
+        available_ = true;
+    } else {
+        cout << "Not loaned: cannot be returned" << endl;
+    }
 }
 
 void Book::renew()
