@@ -25,6 +25,7 @@ public:
 
     void give_back();
 
+    // Renew book
     void renew();
 
 private:
